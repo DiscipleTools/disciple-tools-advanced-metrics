@@ -170,7 +170,7 @@ class DT_Advanced_Metrics_Chart_Streams extends DT_Metrics_Chart_Base {
                 'start' => time() - 3600 * 24 * 30 // 30 days
             ],
         ];
-        $option = isset( $step, $options[$params['step']] ) ? $options[$params['step']] : $options['year'];
+        $option = isset( $options[$step] ) ? $options[$step] : $options['year'];
 
         $advanced_metrics_count = [
             'new_contacts' => [

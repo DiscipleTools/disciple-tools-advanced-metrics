@@ -223,6 +223,9 @@ class Disciple_Tools_Advanced_Metrics
             if ( $female_count === 0 ) {
                 return 'There are no women.';
             }
+            if ( $male_count === 0 ) {
+                return 'There are no men.';
+            }
 
             $output['male_count'] = $male_count;
             $output['female_count'] = $female_count;
@@ -1390,6 +1393,7 @@ class Disciple_Tools_Advanced_Metrics
 
 
     private function seconds_to_time( $seconds ) {
+        $seconds = (int) $seconds;
         $secs = $seconds % 60;
         $mins = floor( ( $seconds % 3600 ) / 60 );
         $hours = floor( ( $seconds % 86400 ) / 3600 );

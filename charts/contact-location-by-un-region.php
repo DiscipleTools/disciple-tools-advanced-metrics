@@ -151,7 +151,7 @@ class DT_Advanced_Metrics_Chart_Contact_Location_By_Country extends DT_Metrics_C
 
         // Sort stats by count in descending order.
         usort( $stat_regions, function ( $a, $b ){
-            return $a['count'] < $b['count'];
+            return $b['count'] <=> $a['count'];
         } );
 
         return [
